@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#f7f6f1" />
+    <meta name="color-scheme" content="light" />
+    <title>قَلَم | QALAM — كتابة أكاديمية وتصميم بصري</title>
+    <meta
+      name="description"
+      content="قَلَم استوديو للكتابة الأكاديمية والتصميم البصري: صياغة المحتوى، تنسيق المستندات، وتصميم العروض التقديمية بعناية تحريرية."
+    />
+    <meta name="author" content="QALAM Studio" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="ar_AR" />
+    <meta property="og:title" content="قَلَم | QALAM — نحوّل أفكارك إلى أعمال تستحق القراءة" />
+    <meta
+      property="og:description"
+      content="كتابة أكاديمية، تنسيق احترافي، وتصميم بصري يليق بمحتواك."
+    />
+    <meta name="twitter:card" content="summary" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">تجاوز إلى المحتوى</a>
+
+    <svg
+      class="svg-defs"
+      width="0"
+      height="0"
+      aria-hidden="true"
+      focusable="false"
+      style="position: absolute"
+    >
+      <defs>
+        <!-- Organic ink edge: a whisper of displacement, never a gimmick. -->
+        <filter id="ink-edge" x="-8%" y="-18%" width="116%" height="136%">
+          <feTurbulence
+            type="fractalNoise"
+            baseFrequency="0.028 0.06"
+            numOctaves="2"
+            seed="7"
+            result="noise"
+          />
+          <feDisplacementMap
+            in="SourceGraphic"
+            in2="noise"
+            scale="3.2"
+            xChannelSelector="R"
+            yChannelSelector="G"
+          />
+        </filter>
+      </defs>
+    </svg>
+
+    <div id="app"></div>
+
+    <noscript>
+      <div class="no-script">
+        <p class="eyebrow eyebrow--plain">QALAM — قَلَم</p>
+        <h1>نحوّل أفكارك إلى أعمال تستحق القراءة.</h1>
+        <p>
+          هذه التجربة التفاعلية تحتاج إلى JavaScript. يمكنك التواصل مع الاستوديو مباشرة
+          لطلب كتابة أكاديمية، تنسيق مستندات، أو تصميم عرض تقديمي.
+        </p>
+        <p>
+          فعّل JavaScript لعرض الموقع كاملاً، أو راسلنا على البريد الذي سيُعلن عبر قنوات
+          الاستوديو الرسمية.
+        </p>
+      </div>
+    </noscript>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
